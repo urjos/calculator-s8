@@ -34,8 +34,6 @@ session_start();
       </button>
     </div>
   </form>
-
-
     <!-- para cambiar colores -->
     <?php if (!empty($_SESSION['result'])): ?>
       <div class="mt-3 p-2 rounded bg-red-100 text-red-700 font-medium">
@@ -50,7 +48,6 @@ session_start();
       </div>
       <?php unset($_SESSION['error']); ?>
     <?php endif; ?>
-
   </div>
 </body>
 </html>
